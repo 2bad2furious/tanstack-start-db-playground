@@ -1568,6 +1568,38 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@standard-schema/spec@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "@standard-schema/spec@npm:1.0.0"
+  checksum: 10c0/a1ab9a8bdc09b5b47aa8365d0e0ec40cc2df6437be02853696a0e377321653b0d3ac6f079a8c67d5ddbe9821025584b1fb71d9cc041a6666a96f1fadf2ece15f
+  languageName: node
+  linkType: hard
+
+"@tanstack/db-ivm@npm:0.1.0":
+  version: 0.1.0
+  resolution: "@tanstack/db-ivm@npm:0.1.0"
+  dependencies:
+    fractional-indexing: "npm:^3.2.0"
+    murmurhash-js: "npm:^1.0.0"
+    sorted-btree: "npm:^1.8.1"
+  peerDependencies:
+    typescript: ">=4.7"
+  checksum: 10c0/82c499348b4038bf999f06ed92c11357b3b835cdab7eec88e0b1b64c19a1c5aa40f16a62929369a81f61f3cf24e89e9996fb4ff6cfb556308b48b62d21e6d8ea
+  languageName: node
+  linkType: hard
+
+"@tanstack/db@npm:0.1.0":
+  version: 0.1.0
+  resolution: "@tanstack/db@npm:0.1.0"
+  dependencies:
+    "@standard-schema/spec": "npm:^1.0.0"
+    "@tanstack/db-ivm": "npm:0.1.0"
+  peerDependencies:
+    typescript: ">=4.7"
+  checksum: 10c0/8eab5488e50bddf7c948128ef4d14b087e786e227bca23dc8fa3444b0b7711ac54f3f7e381a68df54c2429286830d7df1192342f583a91f49633f6e1e3edccd5
+  languageName: node
+  linkType: hard
+
 "@tanstack/directive-functions-plugin@npm:1.130.12":
   version: 1.130.12
   resolution: "@tanstack/directive-functions-plugin@npm:1.130.12"
@@ -1599,10 +1631,34 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@tanstack/query-db-collection@npm:^0.1.2":
+  version: 0.1.2
+  resolution: "@tanstack/query-db-collection@npm:0.1.2"
+  dependencies:
+    "@tanstack/db": "npm:0.1.0"
+  peerDependencies:
+    "@tanstack/query-core": ^5.0.0
+    typescript: ">=4.7"
+  checksum: 10c0/ee6ab342d4fc8d7e547d9b0d7d200e20881a1daa8b72ac207ec16be9434a5a5348a7f6e15c467718dc55991aacd2a11736a0b85cd78bb310dd27b0e450f0a7a9
+  languageName: node
+  linkType: hard
+
 "@tanstack/query-devtools@npm:5.84.0":
   version: 5.84.0
   resolution: "@tanstack/query-devtools@npm:5.84.0"
   checksum: 10c0/8257bebbf648e850f0186175a6e17aa6ac50e2dbb9413953927a698a2f73db8009693980f4c6b0f928a703be353a0b1bd1316031029818be7672db98c1b42cde
+  languageName: node
+  linkType: hard
+
+"@tanstack/react-db@npm:^0.1.0":
+  version: 0.1.0
+  resolution: "@tanstack/react-db@npm:0.1.0"
+  dependencies:
+    "@tanstack/db": "npm:0.1.0"
+    use-sync-external-store: "npm:^1.2.0"
+  peerDependencies:
+    react: ">=16.8.0"
+  checksum: 10c0/c5c2f83fed6533938cc7e671831ae146f1365b7051b404b61f9d2f4232c41098a8a8c17092797c658536d8fb5212692f4b555d072e7e5285f9d5e9dafbe5123f
   languageName: node
   linkType: hard
 
@@ -4038,6 +4094,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"fractional-indexing@npm:^3.2.0":
+  version: 3.2.0
+  resolution: "fractional-indexing@npm:3.2.0"
+  checksum: 10c0/d4d477c2ba369346ef0f03a4776bd78a3426e2778c23f8fd9dd3f51f9a851280bfc412c9bd970de55f1d21b831899f4c7f75f7fb72ae7f92b189eee962564005
+  languageName: node
+  linkType: hard
+
 "fresh@npm:^2.0.0":
   version: 2.0.0
   resolution: "fresh@npm:2.0.0"
@@ -5255,6 +5318,13 @@ __metadata:
   version: 2.1.3
   resolution: "ms@npm:2.1.3"
   checksum: 10c0/d924b57e7312b3b63ad21fc5b3dc0af5e78d61a1fc7cfb5457edaf26326bf62be5307cc87ffb6862ef1c2b33b0233cdb5d4f01c4c958cc0d660948b65a287a48
+  languageName: node
+  linkType: hard
+
+"murmurhash-js@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "murmurhash-js@npm:1.0.0"
+  checksum: 10c0/f8569e16db0ba6f953bf88286e97cf737f1efe97b224e537c9308566ab963a067c7eca5b636fb473d6413c4cc3b79690b78ff7ab0f290e75db91c6fde0df92b4
   languageName: node
   linkType: hard
 
@@ -6775,6 +6845,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"sorted-btree@npm:^1.8.1":
+  version: 1.8.1
+  resolution: "sorted-btree@npm:1.8.1"
+  checksum: 10c0/96b1d920ad40bc9dfcf13698a209532cebe50fa063426d59bd9a862930ab025afec5c5597c254724403b5107f7b7ca91572565f4efc2214ce05d9c617c6b1142
+  languageName: node
+  linkType: hard
+
 "source-map-js@npm:^1.2.0, source-map-js@npm:^1.2.1":
   version: 1.2.1
   resolution: "source-map-js@npm:1.2.1"
@@ -7069,6 +7146,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "tanstack-start-example-basic@workspace:."
   dependencies:
+    "@tanstack/query-db-collection": "npm:^0.1.2"
+    "@tanstack/react-db": "npm:^0.1.0"
     "@tanstack/react-query": "npm:^5.84.1"
     "@tanstack/react-query-devtools": "npm:^5.84.1"
     "@tanstack/react-router": "npm:^1.130.12"
@@ -7651,7 +7730,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"use-sync-external-store@npm:^1.5.0":
+"use-sync-external-store@npm:^1.2.0, use-sync-external-store@npm:^1.5.0":
   version: 1.5.0
   resolution: "use-sync-external-store@npm:1.5.0"
   peerDependencies:
